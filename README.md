@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BloodLink – Demandes de sang et Dons
 
 Ma partie du projet BloodLink (PHP MVC, Esprit – Projet Technologies Web 2A) : les modules **Demandes de sang** et **Dons** (sang ou argent, avec visibilité anonyme ou publique), plus la connexion nécessaire pour les utiliser.
@@ -17,3 +18,6 @@ Ma partie du projet BloodLink (PHP MVC, Esprit – Projet Technologies Web 2A) :
 | Donneur | `donneur@bloodlink.tn` | `Donneur@1234` |
 
 Détails : [docs/demandes_dons.md](docs/demandes_dons.md).
+=======
+# bloodlink.
+>>>>>>> origin/kassas
