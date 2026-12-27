@@ -9,6 +9,7 @@
             <a class="<?= navActive('accueil.php') ?>" href="<?= e(front('accueil.php')) ?>">Accueil</a>
             <a class="<?= navActive('demandes.php') ?>" href="<?= e(front('demandes.php')) ?>">Demandes</a>
             <a class="<?= navActive('dons.php') ?>" href="<?= e(front('dons.php')) ?>">Dons</a>
+<a class="<?= navActive('dons.php') ?>" href="<?= e(front('dons.php')) ?>">Dons</a>
             <?php if (AuthC::isAuthenticated()): ?>
                 <?php if (AuthC::hasRole('admin') || AuthC::hasRole('centre')): ?>
                     <a href="<?= e(back('tableau_de_bord.php')) ?>">Back office</a>
