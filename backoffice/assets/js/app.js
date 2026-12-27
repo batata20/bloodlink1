@@ -1,0 +1,23 @@
+import { initGeocodageCentres } from './modules/geocodage.js';
+import { initMenu } from './modules/menu.js';
+import { initConfirmation } from './modules/confirmation.js';
+import { initValidation } from './modules/validation.js';
+import { initTableaux } from './modules/tableau.js';
+import { initValidationCentres } from './modules/validationCentres.js';
+
+initMenu();
+initConfirmation();
+initValidation();
+initTableaux();
+initValidationCentres(); // après initValidation() : complète ses contrôles
+
+window.addEventListener('load', () => document.getElementById('spinner')?.classList.add('hide'));
+if (document.readyState === 'complete') {
+    document.getElementById('spinner')?.classList.add('hide');
+}
+
+import { initLanguage } from './modules/language.js';
+initLanguage();
+
+// Remplit automatiquement les coordonnées GPS à partir de l'adresse et de la ville.
+initGeocodageCentres();
