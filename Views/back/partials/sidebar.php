@@ -5,6 +5,8 @@ $currentPage = $currentPage ?? pageCourante();
 $menuBack = [
     ['demandes', 'Demandes de sang', '&#127384;', 'staff', 'Views/back/demandes/liste_demandes.php'],
     ['dons', 'Dons', '&#127873;', 'admin', 'Views/back/dons/liste_dons.php'],
+['sponsors', 'Sponsors', '&#129309;', 'admin', 'Views/back/sponsors/liste_sponsors.php'],
+['contrats', 'Contrats', '&#128196;', 'admin', 'Views/back/contrats/liste_contrats.php'],
 ];
 ?>
 
